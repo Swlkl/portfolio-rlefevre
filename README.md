@@ -5,7 +5,7 @@ Portfolio personnel développé en HTML5, CSS3 et JavaScript vanilla. Ce site pr
 ## Aperçu
 
 - **Dépôt GitHub :** [Swlkl/portfolio-rlefevre](https://github.com/Swlkl/portfolio-rlefevre)
-- **Démo en ligne :** `[À compléter si hébergé sur GitHub Pages ou ton serveur]`
+- **Démo en ligne :** (https://swlkl.github.io/portfolio-rlefevre/)
 
 ## Technologies utilisées
 
