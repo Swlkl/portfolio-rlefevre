@@ -63,6 +63,7 @@ header {
     padding: 0;
     display: flex;
     position: relative;
+    z-index: 1;
 }
 
 .name-profesion {
@@ -139,6 +140,7 @@ header {
     left: 24px;
     top: 0;
     position: absolute;
+    z-index: 0;
 }
 
 .btn-nav-comp {
@@ -249,4 +251,5 @@ header {
     top: 6vh;
     right: 5vh;
     position: relative;
+    user-select: none;
 }
