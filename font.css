@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'Panchang-Extrabold';
+  src: url('fonts/Panchang-Extrabold.woff2') format('woff2'),
+       url('fonts/Panchang-Extrabold.woff') format('woff'),
+       url('fonts/Panchang-Extrabold.ttf') format('truetype');
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Panchang-Bold';
+  src: url('../fonts/Panchang-Bold.woff2') format('woff2'),
+       url('../fonts/Panchang-Bold.woff') format('woff'),
+       url('../fonts/Panchang-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Author-Regular';
+  src: url('../fonts/Author-Regular.woff2') format('woff2'),
+       url('../fonts/Author-Regular.woff') format('woff'),
+       url('../fonts/Author-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PlusJakartaSans-Light';
+  src: url('../fonts/PlusJakartaSans-Light.woff2') format('woff2'),
+       url('../fonts/PlusJakartaSans-Light.woff') format('woff'),
+       url('../fonts/PlusJakartaSans-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+    font-family: 'Ndot-Regular';
+    src: url(https://cdn.shopify.com/oxygen-v2/44140/39448/83029/3367676/fonts/Ndot-55.otf) format("opentype");
+    font-weight: 55;
+    font-style: normal
+}
