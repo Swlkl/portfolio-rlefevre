@@ -18,7 +18,6 @@ Portfolio personnel développé en HTML5, CSS3 et JavaScript vanilla. Ce site pr
 ```text
 portfolio-rlefevre/
 ├── CV/             # Curriculum Vitae téléchargeable
-├── fonts/          # Fichiers de polices locales
 ├── icon/           # Icônes d'interface
 ├── image/          # Visuels et aperçus des projets
 ├── index.html      # Page principale du portfolio
