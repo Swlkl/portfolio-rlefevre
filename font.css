@@ -1,11 +1,13 @@
 @font-face {
   font-family: 'Panchang-Extrabold';
-  src: url('fonts/Panchang-Extrabold.woff2') format('woff2'),
-       url('fonts/Panchang-Extrabold.woff') format('woff'),
-       url('fonts/Panchang-Extrabold.ttf') format('truetype');
+  src: url('../fonts/Panchang-Extrabold.woff2') format('woff2'),
+       url('../fonts/Panchang-Extrabold.woff') format('woff'),
+       url('../fonts/Panchang-Extrabold.ttf') format('truetype');
+  font-weight: 800;
   font-display: swap;
   font-style: normal;
 }
+
 @font-face {
   font-family: 'Panchang-Bold';
   src: url('../fonts/Panchang-Bold.woff2') format('woff2'),
@@ -41,4 +43,14 @@
     src: url(https://cdn.shopify.com/oxygen-v2/44140/39448/83029/3367676/fonts/Ndot-55.otf) format("opentype");
     font-weight: 55;
     font-style: normal
+}
+
+@font-face {
+  font-family: 'Anton-Regular';
+  src: url('../fonts/Anton-Regular.woff2') format('woff2'),
+       url('../fonts/Anton-Regular.woff') format('woff'),
+       url('../fonts/Anton-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
 }

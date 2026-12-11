@@ -248,9 +248,12 @@ section {
 
 .number-text {
     position: absolute;
-    bottom: 24px;
+    bottom: 86.6%;
     transform: rotate(90deg);
     transform-origin: bottom left;
+    font-family: fantasy;
+    font-weight: 200;
+    font-size: 12vh;
 }
 
 .info-block {
