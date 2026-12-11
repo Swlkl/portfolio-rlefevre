@@ -24,6 +24,12 @@ section {
     height: 17px;
 }
 
+#void {
+    height: 90.5vh;
+    width: 100%;
+    position: relative;
+}
+
 header {
     display: flex;
     justify-content: center;
@@ -135,11 +141,10 @@ header {
     align-items: center;
     gap: 10px;
     width: 100%;
-    height: 93vh;
-    padding: 0px;
-    left: 24px;
-    top: 0;
-    position: absolute;
+    height: 41px;
+    padding: 0;
+    display: flex;
+    position: relative;
     z-index: 0;
 }
 
@@ -151,8 +156,7 @@ header {
     height: min-content;
     padding: 0;
     display: flex;
-    position: absolute;
-    bottom: 0;
+    position: relative;
 }
 
 .btn-nav-comp-container {
@@ -207,7 +211,8 @@ header {
 .container-info {
     width: 99.063%;
     height: 95.407vh;
-    position: relative;
+    position: absolute;
+    left: 25px;
     display: inline-flex;
     top: 60px;
 }
