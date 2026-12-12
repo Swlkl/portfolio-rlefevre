@@ -21,11 +21,11 @@ section {
 }
 
 .icon {
-    height: 17px;
+    min-height: 17px;
 }
 
 #void {
-    height: 90.5vh;
+    min-height: 90.5vh;
     width: 100%;
     position: relative;
 }
@@ -274,4 +274,25 @@ section {
     transform-origin: top left;
     transform: rotate(90deg);
     user-select: none;
+}
+
+.tape {
+    min-height: 5vh;
+    background-color: #E5E5F7;
+    opacity: 0.8;
+    background: repeating-linear-gradient( -45deg, #616161, #616161 5px, #ebebeb 5px, #ebebeb 25px );
+    filter: blur(7px);
+    border-top: solid 1px #000000;
+    border-bottom: solid 1px #000000;
+    flex-flow: row;
+    flex: none;
+    place-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    position: absolute;
+    z-index: 0;
+    background-color: #E5E5F7;
 }
